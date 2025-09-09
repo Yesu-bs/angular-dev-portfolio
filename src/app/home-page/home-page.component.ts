@@ -21,6 +21,10 @@ import { QualificationModalComponent } from '../qualification-modal/qualificatio
 })
 export class HomePageComponent implements OnInit {
   profile = PROFILE;
+  myname = 'YESUBALASINGAM ';
+
+
+
   firstname = 'white';
   lastname = 'white';
   projectsColour = 'white';
@@ -32,6 +36,9 @@ export class HomePageComponent implements OnInit {
   skillsColour = 'white';
   skillsColourNext = 'white';
   aboutColour = 'white';
+  certificatesColour = 'white';
+certificatesColourNext = 'white';
+
 
   constructor(private router: Router, private modalService: NgbModal, route: ActivatedRoute) {
     route.queryParams.subscribe(p => this.paramsChanged(p));
@@ -103,32 +110,41 @@ export class HomePageComponent implements OnInit {
     });
   }
 
-  private setColors(){
+  private setColors() {
     let seq = 0;
-    const colorsequence = [
-      'white',
-      'tertiary'
-    ];
-    if (this.profile.projects && this.profile.projects.length > 0){
+    const colorsequence = ['white', 'tertiary'];
+  
+    if (this.profile.projects && this.profile.projects.length > 0) {
       this.projectsColour = colorsequence[seq % colorsequence.length];
       seq++;
       this.projectsColourNext = colorsequence[seq % colorsequence.length];
     }
-    if (this.profile.roles && this.profile.roles.length > 0){
+  
+    if (this.profile.roles && this.profile.roles.length > 0) {
       this.rolesColour = colorsequence[seq % colorsequence.length];
       seq++;
       this.rolesColourNext = colorsequence[seq % colorsequence.length];
     }
-    if (this.profile.qualifications && this.profile.qualifications.length > 0){
+  
+    if (this.profile.qualifications && this.profile.qualifications.length > 0) {
       this.qualificationsColour = colorsequence[seq % colorsequence.length];
       seq++;
       this.qualificationsColourNext = colorsequence[seq % colorsequence.length];
     }
-    if (this.profile.skills && this.profile.skills.length > 0){
+  
+    if (this.profile.certificates && this.profile.certificates.length > 0) {
+      this.certificatesColour = colorsequence[seq % colorsequence.length];
+      seq++;
+      this.certificatesColourNext = colorsequence[seq % colorsequence.length];
+    }
+  
+    if (this.profile.skills && this.profile.skills.length > 0) {
       this.skillsColour = colorsequence[seq % colorsequence.length];
       seq++;
       this.skillsColourNext = colorsequence[seq % colorsequence.length];
     }
+  
     this.aboutColour = colorsequence[seq % colorsequence.length];
   }
+  
 }

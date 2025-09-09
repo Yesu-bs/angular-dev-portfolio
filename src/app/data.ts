@@ -1,171 +1,204 @@
 import { Profile } from './_Classes/profile';
 
 export const PROFILE: Profile = {
-  name: 'Joseph Bloggs',
+  name: 'Yesubalasingam',
   title: 'Web Developer',
-  location: 'Anytown, Your County, United Kingdom',
-  email: 'joe.bloggs@yourdomain.com',
+  location: 'Kallakurichi, Tamilnadu, India',
+  email: 'yesubalasingam20@gmail.com',
   projects: [
     {
-      name: 'My Website',
-      owner: 'Joseph Bloggs',
+      name: 'GACN-Goverment Arts College Nandanam Clg website',
+      owner: 'Yesubalasingam',
       icon: ['fab' , 'angular'],
-      url: 'https://darylbuckle.github.io/angular-dev-portfolio',
-      image: 'assets/images/my-website-thumb.png',
-      images: ['assets/images/my-website-1.png', 'assets/images/my-website-2.png'],
+      url: 'https://github.com/Yesu-bs/gacn/tree/master/gacn',
+      image: 'assets/images/gacn.png',
+      images: ['assets/images/gacn.png', 'assets/images/gacn.png'],
       private: false,
-      startdate: new Date(2020, 6, 1),
-      current: true,
+      enddate: new Date(2024, 9, 1),
+      current: false,
       skills: [
-        { name: 'Angular', group: 'Front End' },
+        { name: 'HTML ,CSS ,JS', group: 'Front End' },
         { name: 'Bootstrap', group: 'Front End' },
-        { name: 'GitHub Pages', group: 'Hosting' }
+        { name: 'PHP ,Mysql', group: 'Back End' }
       ],
-      info: '<p>This is my porfolio page. You are looking at it right now.</p>' +
-      '<p>The page was created from <a href=\'https://www.github.com/DarylBuckle/angular-dev-portfolio\'>angular-dev-portfolio</a>.</p>'
+      info: '<p>This is GACN College website. You are looking at it right now.</p>' +
+      '<p><a href=\' https://github.com/Yesu-bs/gacn/tree/master/gacn\'>github</a>.</p>'
     },
     {
-      name: 'angular-tour-of-heroes',
-      owner: 'Joseph Bloggs',
+      name: 'Anual Academic Audit Department Project',
+      owner: 'Yesubalasingam',
       icon: ['fab' , 'angular'],
+      url: 'https://github.com/Yesu-bs/college_project/tree/main/CS_AAA',
+      image: 'assets/images/aaa.png',
+      images: ['assets/images/aaa.png', 'assets/images/aaa.png'],
       private: false,
-      enddate: new Date(2020, 5, 1),
+      enddate: new Date(2023, 5, 1),
       skills: [
-        { name: 'Angular', group: 'Skills' },
-        { name: 'Front End Development', group: 'Skills' },
+        { name: 'HTML ,CSS ,JS', group: 'Front End' },
+        { name: 'Bootstrap', group: 'Front End' },
+        { name: 'PHP ,Mysql', group: 'Back End' }
       ],
-      info: '<p>This was a tutorial I did to learn Angular.</p>' +
-      '<p>For more info visit <a href=\'https://angular.io/tutorial\'>https://angular.io/tutorial</a>.</p>'
+      info: '<p>This is our Department Website for maintaing their anual academic details.</p>' +
+      '<p>For more info visit <a href=\'github.com/Yesu-bs/college_project/tree/main/CS_AAA\'></a>github</p>'
+    },{
+      name: 'Fitness App',
+      owner: 'Yesubalasingam',
+      icon: ['fab' , 'angular'],
+      url: 'https://github.com/Yesu-bs/Fitness_management_Systsm',
+      image: 'assets/images/fitness.png',
+      images: ['assets/images/fitness.png', 'assets/images/fitness.png'],
+      private: false,
+      enddate: new Date(2022, 4, 30),
+      skills: [
+        { name: 'HTML ,CSS ,JS', group: 'Front End' },
+        { name: 'Bootstrap', group: 'Front End' },
+        { name: 'JSP ,Servlet ,Mysql', group: 'Back End' }
+      ],
+      info: '<p>This is my Personal website.</p>' +
+      '<p>For more info visit <a href=\'github.com/Yesu-bs/college_project/tree/main/CS_AAA\'></a>github</p>'
     },
   ],
   roles: [
     {
-      title: 'Web Software Developer',
-      company: 'ABC Solutions',
-      location: 'Anytown, Your County, United Kingdom',
+      title: 'Full Stack Developer Intern',
+      company: 'Isthara Parks Pvt. Ltd., Hyderabad',
+      location: 'Kondapur, Hyderabad, Telangana',
       url: '',
-      startdate: new Date(2018, 2, 1),
+      startdate: new Date(2025, 4, 1),
       current: true,
       positions: [
         {
-          title: 'Web Software Developer',
-          company: 'Halo Service Solutions',
-          startdate: new Date(2019, 8, 1),
+          title: 'FullStack Developer Intern',
+          company: 'Isthara Parks Pvt. Ltd., Hyderabad',
+          startdate: new Date(2025, 4, 1),
           current: true
         },
-        {
-          title: 'Junior Developer',
-          company: 'Halo Service Solutions',
-          startdate: new Date(2018, 2, 1),
-          enddate: new Date(2019, 8, 1),
-          current: false
-        },
+        
       ],
-      info: '<p>I was employed as a Junior Developer and am now a Web Software Developer. I have worked on building several websites for a range of customers throughout my time at ABC.</p>' +
+      info: '<p>I was employed as a Full stack Developer Intern . I have worked on building several websites for a range of customers throughout my time at Isthara Parks.</p>' +
       'Role duties;' +
         '<ul>' +
           '<li>Helping with web design</li>' +
-          '<li>Liasing with customers</li>' +
+          '<li>Helping with creating apis</li>' +
           '<li>Creating websites to customer specification</li>' +
-          '<li>Training junior developers</li>' +
+          '<li>working with their erp enhancements</li>' +
         '</ul>',
       projects: [
         {
-          name: 'Project 1',
-          owner: 'ABC Solutions',
-          role: 'ABC Solutions',
+          name: 'Company',
+          owner: 'Isthara Parks Pvt. Ltd., Hyderabad',
+          role: 'Intern',
           private: true,
-          startdate: new Date(2019, 6, 1),
-          enddate: new Date(2019, 8, 1),
+          startdate: new Date(2025, 4, 30),
+          enddate: new Date(2025, 9, 30),
           current: false,
-          skills: [
-            { name: 'HTML', group: 'Front End' },
-            { name: 'CSS', group: 'Front End' },
-            { name: 'Javascript', group: 'Front End' },
-            { name: 'Wordpress', group: 'Front End' },
-            { name: 'PHP', group: 'Back End' },
-          ],
-          info: '<p>This is an example of a project.</p>' +
-          '<p>Details about this project will show here.</p>' +
-          '<p>You can also show multiple images of the project above.</p>'
+          image: 'assets/images/isthara.png',
+          images: ['assets/images/isthara.png', 'assets/images/isthara.png'],
+          
         },
-        {
-          name: 'Project 2',
-          owner: 'ABC Solutions',
-          role: 'ABC Solutions',
-          private: true,
-          startdate: new Date(2019, 6, 1),
-          enddate: new Date(2019, 8, 1),
-          current: false,
-          skills: [
-            { name: 'HTML', group: 'Front End' },
-            { name: 'CSS', group: 'Front End' },
-            { name: 'Javascript', group: 'Front End' },
-            { name: 'Wordpress', group: 'Front End' },
-            { name: 'PHP', group: 'Back End' },
-          ],
-          info: '<p>This is an example of a project.</p>' +
-          '<p>Details about this project will show here.</p>' +
-          '<p>You can also show multiple images of the project above.</p>'
-        }
+       
       ]
     },
     {
-      title: 'Service Desk Engineer',
-      company: 'XYZ Ltd',
-      location: 'Anytown, Your County, United Kingdom',
+      title: 'Front end Developer Intern',
+      company: 'Elysium Technologies Private Limited',
+      location: 'Madurai, Tamilnadu, India',
       url: '',
-      startdate: new Date(2016, 7, 1),
-      enddate: new Date(2018, 2, 1),
+      startdate: new Date(2024, 12, 1),
+      enddate: new Date(2025, 3, 31),
       current: false,
-      info: '<p>My first full time job after graduating from university. This role gave me my first professional experiences working in Software.</p>'
+      info: '<p>Worked with  Engineered reusable UI components (data tables, forms) using Angular for internal projects.</p>'
     },
     {
-      title: 'Intern Software Developer',
-      company: 'CBA Software',
-      location: 'Anytown, Your County, United Kingdom',
+      title: 'Back End Developer Intern',
+      company: 'Qantler Technologies',
+      location: 'Tiruchirappalli,Tamilnadu, India',
       url: '',
-      startdate: new Date(2015, 5, 1),
-      enddate: new Date(2015, 7, 1),
+      startdate: new Date(2024, 5, 1),
+      enddate: new Date(2024, 6, 30),
       current: false,
-      info: '<p>I interned at CBA Software whilst at University.</p>'
+      info: '<p>Worked with backend Technologies.</p>'
     }
   ],
+  certificates: [
+    {
+      name: 'LeetCode Problem Solver',
+      owner: 'Self',
+      role: 'Achievement',
+      private: false,
+      startdate: new Date(2023, 1, 1),
+      image: 'assets/images/leetcode.png',
+      url: 'https://leetcode.com/u/yesubalasingam/',
+      info: '<p>Solved 380+ coding problems, showing strong DSA proficiency.</p>'
+    },
+    {
+      name: 'Java Programming - Udemy',
+      owner: 'Udemy',
+      role: 'Certificate',
+      private: false,
+      startdate: new Date(2024, 5, 1),
+      image: 'assets/images/udemy.png',
+      url: 'https://drive.google.com/file/d/1G06ztHtgkq9MfquADFRXH4wq9V7xaEJH/view?usp=drivesdk ',
+      info: '<p>Certified in Java, OOP, and application development.</p>'
+    },
+    {
+      name: 'YouTube Content Creator',
+      owner: 'Techie Bala',
+      role: 'Content',
+      private: false,
+      image: 'assets/images/utube.png',
+      url: 'https://www.youtube.com/@TechieBala',
+      info: '<p>Run a channel focused on DSA in Java (Tamil).</p>'
+    },
+    {
+      name: 'Symposium Prize Winner',
+      owner: 'Bishop Heber College',
+      role: 'Award',
+      private: false,
+      image: 'assets/images/symp.png',
+      info: '<p>Won Technical Debugging prize at Bishop Heber College symposium.</p>'
+    }
+  ],
+  
+  
   qualifications: [
     {
-      name: 'Bachelor of Science in Computer Science',
-      location: 'Your University',
+      name: 'Master of Computer Application',
+      location: 'Tiruchirappalli',
       grade: 'First Class Honours',
-      startdate: new Date (2013, 8, 1),
-      enddate: new Date (2016, 7, 1),
+      startdate: new Date (2023, 6, 1),
+      enddate: new Date (2025, 5, 30),
       current: false,
       icon: ['fas' , 'graduation-cap'],
-      info: '<p>You can enter more information about your qualifcation here.</p>'
+      info: '<p>Complted MCA.</p>'
     },
     {
-      name: 'Example Qualification',
-      location: 'ABC Solutions',
-      enddate: new Date (2019, 11, 1),
-      image: 'https://www.microsoft.com/en-us/CMSImages/lrn_mcc-MTA-Certification2x.png?version=6303ba51-6df0-6c10-fedd-3d21cd6672f4',
-      info: '<p>You can enter more information about your qualifcation here.</p>'
+      name: 'Bachelor of Computer Application',
+      location: 'Tiruchirappalli',
+      grade: 'First Class Honours',
+      startdate: new Date (2019, 6, 1),
+      enddate: new Date (2022, 5, 30),
+      current: false,
+     
+      info: '<p>Complted BCA.</p>'
     },
     {
-      name: 'A Levels',
-      location: 'Anytown High School',
-      grade: '4 x A-C grades',
-      startdate: new Date (2011, 8, 1),
-      enddate: new Date (2013, 7, 1),
+      name: 'HSC',
+      location: 'Bharathi Matric Hr Sec School',
+      grade: '74.26%',
+      startdate: new Date (2018, 6, 1),
+      enddate: new Date (2019, 4, 30),
       icon: ['fas' , 'book-open'],
-      info: '<p>You can enter more information about your qualifcation here.</p>'
+      info: '<p>Completed Hsc with 74.16%.</p>'
     },
     {
-      name: 'GCSEs',
-      location: 'Anytown High School',
-      grade: '10 x A-C grades',
-      startdate: new Date (2009, 8, 1),
-      enddate: new Date (2011, 7, 1),
+      name: 'SSLC',
+      location: 'Government Hr Sec School',
+      grade: '90.40%',
+      startdate: new Date (2016, 6, 1),
+      enddate: new Date (2017, 4, 30),
       icon: ['fas' , 'book-open'],
-      info: '<p>You can enter more information about your qualifcation here.</p>'
+      info: '<p>Completed SSLC with 90.40%.</p>'
     },
   ],
   skills: [
@@ -183,15 +216,14 @@ export const PROFILE: Profile = {
     { name: 'My SQL', group: 'Technologies', level: 70 },
     { name: 'Git', group: 'Technologies', level: 80 },
   ],
-  linkedin: 'yourusernamegoeshere',
-  facebook: 'yourusernamegoeshere',
-  twitter: 'yourusernamegoeshere',
-  instagram: 'yourusernamegoeshere',
-  github: 'yourusernamegoeshere',
-  stackoverflow: 'youruseridgoeshere',
-  mailto: 'joe.bloggs@yourdomain.com?subject=Contact Request',
-  about: '<p>Hi, I\'m Joe. As you might of guessed, I am not real.</p>' +
-  '<p>If I was real, I\'d probably write a bit about my experiences as a Developer and about how I love Football, but alas, I am not.</p>' +
-  '<p>This page serves as a way of showing an example of what angular-dev-portfolio looks like and what it can do. It\'s extremely easy to customise!</p>' +
-  '<p>For more information please visit the Github repository at <a href=\'https://github.com/DarylBuckle/angular-dev-portfolio\'>https://github.com/DarylBuckle/angular-dev-portfolio</a>.</p>'
+  linkedin: 'https://www.linkedin.com/in/yesubalasingam-p-615964256/',
+  
+  github: 'https://github.com/Yesu-bs',
+  stackoverflow: '',
+  mailto: 'yesubalasingam20@gmail.com',
+  about: '<p>Hi, I\'m Yesubalasingam, a passionate Full-Stack Developer.</p>' +
+  '<p>I specialize in Java, Spring Boot, Angular, React, MySQL, JSP, and PHP. I enjoy solving problems with Data Structures & Algorithms and building scalable applications.</p>' +
+  '<p>This portfolio highlights my projects, skills, and journey as a developer. I love exploring new technologies and continuously improving myself.</p>' +
+  '<p>For more details, feel free to connect with me on <a href="https://www.linkedin.com/in/yesubalasingam-p-615964256" target="_blank">LinkedIn</a>.</p>'
+
 };

@@ -132,5 +132,8 @@
       }
     }
   },
-  "defaultProject": "angular-dev-portfolio"
+  "defaultProject": "angular-dev-portfolio",
+  "cli": {
+    "analytics": false
+  }
 }

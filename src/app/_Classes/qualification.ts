@@ -2,7 +2,8 @@ export interface Qualification {
     name: string; // The name/title of the qualifcation.
     location?: string; // The place of study.
     grade?: string; // Grade obtained.
-    icon?: object; // A font awesome icon to show for this qualification.
+    icon?: object;
+    iconn?:String, // A font awesome icon to show for this qualification.
     image?: string; // The url of an image to show instead of an icon. This can be the url of a public image or the path of a local asset.
     imagestyle?: object; // If image is set you can use this to apply custom styles to the image.
     startdate?: Date; // When you started studying. Must have either 'enddate' set or 'current' === true.

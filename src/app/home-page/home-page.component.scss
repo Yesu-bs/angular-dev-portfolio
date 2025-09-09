@@ -1,25 +1,32 @@
 
 @import '../../theme.scss';
 
-.profile-intro{
-    margin-top: 30px;
-    letter-spacing: 15px;
-    color: map-get($theme-colors, primary);
-    h1{
-        font-size: 2.5rem;
-        font-weight: 200;
-        text-transform: uppercase;
-    }
-    .profile-detail{
-        text-transform: uppercase;
-    }
-    .name{
-      margin-bottom: 30px;
-      .name-mid{
-        display: none;
-      }
-    }
+.profile-intro h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-align: center;
+
+  /* prevent break */
+  white-space: nowrap;
+
+  /* spacing without letter-spacing bug */
+  word-spacing: 8px;
+
+  /* gradient fix */
+  background: linear-gradient(to right, #ffffff 0%, #ffcc00 100%);
+  background-size: 100%;
+  background-repeat: no-repeat;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  display: inline-block;
 }
+
+ 
+
+
+
 @media (min-width: 992px){
   .profile-intro{
     .name{

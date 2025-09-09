@@ -3,9 +3,8 @@
         <app-avatar></app-avatar>
         <div class="profile-intro">
             <div class="name text-secondary-text-title">
-                <h1 class="display-4 name-1"> {{firstname}}</h1>
-                <h1 class="display-4 name-mid">&#8729;</h1>
-                <h1 class="display-4 name-2"> {{lastname}}</h1>
+                <h1 class="display-4 name-1" [innerHTML]="myname"></h1>
+
             </div>
             <div class="profile-detail text-secondary-text">
                 {{profile.title}}
@@ -46,9 +45,9 @@
             <div class="text-center">
                 <div class="row justify-content-center">
                     <div class="section-header col-lg-6" style="margin-bottom: 30px;">
-                        <h2>Experience</h2>
+                        <h2>Internship Experience</h2>
                         <p class="section-header-desc">
-                            My professional experience.
+                            My Internship experience.
                         </p>
                     </div>
                     <div class="col-md-12">
@@ -66,6 +65,61 @@
         </div>
     </app-group>
 </div>
+<div *ngIf="profile.certificates && profile.certificates.length > 0">
+    <app-group color="{{certificatesColour}}" nextcolor="{{certificatesColourNext}}" mark="Certificates & Achievements">
+      <div>
+        <div class="text-center">
+          <div class="row justify-content-center">
+            <div class="section-header col-lg-6" style="margin-bottom: 30px;">
+              <h2>Certificates & Achievements</h2>
+            </div>
+            <div class="col-md-12">
+                <ul class="timeline">
+                    <li *ngFor="let cert of profile.certificates">
+                        <div class="d-flex align-items-center">
+                          <a *ngIf="cert.url" [href]="cert.url" target="_blank" style="display:inline-block; text-decoration:none;">
+                            <img 
+                              [src]="cert.image" 
+                              [alt]="cert.name" 
+                              class="img-fluid mx-3"
+                              style="
+                                max-width: 440px; 
+                                border-radius: 20px; 
+                                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                              "
+                              onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 16px rgba(0,0,0,0.3)';"
+                              onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='none';"
+                            >
+                          </a>
+                      
+                          <!-- If no URL is available, just show image -->
+                          <ng-container *ngIf="!cert.url">
+                            <img 
+                              [src]="cert.image" 
+                              [alt]="cert.name" 
+                              class="img-fluid mx-3"
+                              style="
+                                max-width: 440px; 
+                                border-radius: 20px;
+                              "
+                            >
+                          </ng-container>
+                          <h4 style="margin-top: 10px;">{{ cert.name }}</h4>
+
+    <!-- Certificate Info (HTML safe) -->
+    <div [innerHTML]="cert.info" style="font-size: 14px; color: #555;"></div>
+                        </div>
+                      </li>                      
+                  </ul>
+                  
+            </div>
+          </div>
+        </div>
+      </div>
+    </app-group>
+  </div>
+  
+  
 <div *ngIf="profile.qualifications != null && profile.qualifications.length > 0">
     <app-group color="{{qualificationsColour}}" nextcolor="{{qualificationsColourNext}}" mark="Education">
         <div>

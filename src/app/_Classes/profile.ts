@@ -1,15 +1,29 @@
+
 import { Project } from './project';
 import { Role } from './role';
 import { Qualification } from './qualification';
 import { Skill } from './skill';
 
-
+export interface Certificate {
+  name: string;         // Certificate / Achievement name
+  owner?: string;       // Issuer (Udemy, LeetCode, etc.)
+  role?: string;        // Type (Achievement, Certificate, Prize)
+  private?: boolean;
+  startdate?: Date;
+  enddate?: Date;
+  current?: boolean;
+  image?: string;       // Certificate image path
+  images?: string[];    // Multiple images (if needed)
+  url?: string;         // Link to certificate / profile
+  info?: string;        // Small description (HTML allowed)
+}
 export interface Profile {
     name: string; // Your name.
     title: string; // Your current job title.
     location?: string; // Your current location.
     projects?: Project[]; // A list of your own projects outside of employment.
-    roles?: Role[]; // A list of companies that you have been employed at.
+    roles?: Role[];
+    certificates?: Certificate[]; // A list of companies that you have been employed at.
     qualifications?: Qualification[]; // A list of your qualifications.
     skills?: Skill[]; // A list of skills and/ore technologies that you have worked with.
     linkedin?: string; // Your LinkedIn user name. If set this will show in the footer.
